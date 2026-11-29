@@ -1177,23 +1177,7 @@ Jika backend memakai port 8001, ubah `NEXT_PUBLIC_API_BASE_URL` menjadi `http://
 
 ---
 
-## 13. Catatan keamanan dan deployment
-
-Starter ini ditujukan untuk development dan integrasi awal. Sebelum dipakai dalam event publik:
-
-- Set `APP_DEBUG=false` pada production.
-- Gunakan HTTPS dan kredensial database yang kuat.
-- Batasi akses akun admin dan gunakan password yang kuat.
-- Backup database sebelum dan selama event.
-- Review rate limit sesuai jumlah pemain serentak.
-- Pertimbangkan proteksi tambahan terhadap spam, automation, dan penyalahgunaan endpoint publik.
-- Jangan menganggap timer frontend sebagai pengaman; timer server tetap otoritatif.
-- Uji beban API dan database jika jumlah pemain diperkirakan besar.
-- Tentukan kebijakan moderasi nickname dan penghapusan data sebelum acara.
-
----
-
-## 14. Referensi dokumentasi dalam repository
+## 13. Referensi dokumentasi dalam repository
 
 Dokumentasi resmi teknologi:
 
